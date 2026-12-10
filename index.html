@@ -227,7 +227,6 @@ footer{padding:22px;text-align:center;font:600 14px Raleway,sans-serif;color:var
   <h2>Ready for the <em>next route?</em></h2>
   <p>I'm looking for internships and projects in experience design, guest experience and event strategy. If you've got a problem worth climbing, I'd love to hear about it.</p>
   <div class="row" id="contactRow"></div>
-  <small id="contactText"></small>
 </section>
 <footer>Have fun and be safe! © <span id="yr"></span> Halle Northrup</footer>
 
@@ -360,7 +359,6 @@ showMode(modeKeys[0]);
 $('#contactRow').innerHTML = `<a class="btn" href="${LINKS.linkedin}" target="_blank" rel="noopener">Connect on LinkedIn</a>
   <a class="btn ghost" href="${LINKS.instagram}" target="_blank" rel="noopener">Follow my adventures</a>
   ${LINKS.email?`<a class="btn ghost" href="mailto:${LINKS.email}">Email me</a>`:''}`;
-$('#contactText').textContent = 'linkedin.com/in/hallemeinorthrup' + (LINKS.email ? ' · ' + LINKS.email : '');
 $('#yr').textContent = new Date().getFullYear();
 
 /* altitude bar + topo scrollspy */
